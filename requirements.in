@@ -17,4 +17,4 @@ tornado>=6.6.1
 urllib3>=2.8.0
 brotli>=1.2.1
 opentelemetry-api>=1.45.2
-filelock>=4.2.1
+filelock>=4.3.0
